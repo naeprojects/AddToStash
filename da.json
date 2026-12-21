@@ -1,19 +1,18 @@
 {
  "wk": {
-  "t": "December 7–13, 2026",
-  "u": "https://www.da.gov.ph/wp-content/uploads/2026/12/Weekly-Average-Prices-December-7-13-2026.pdf",
-  "key": 20261213
+  "t": "December 14–20, 2026",
+  "u": "https://www.da.gov.ph/wp-content/uploads/2026/12/Weekly-Average-Prices-December-14-20-2026.pdf",
+  "key": 20261220
  },
  "dl": {
   "t": "December 20, 2026",
   "u": "https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-20-2026.pdf",
-  "key": 20261220,
-  "alt": "https://www.da.gov.ph/wp-content/uploads/2026/12/December-20-2026-DPI-AFC.pdf"
+  "key": 20261220
  },
  "cz": {
-  "t": "December 19, 2026",
-  "u": "https://drive.google.com/file/d/1_YoIZwRzEzjuTZl0LuE_iMiARC9ay39t/view?usp=sharing",
-  "key": 20261219
+  "t": "December 20, 2026",
+  "u": "https://drive.google.com/file/d/1jkPGV9_X4qObWjYOQXMRH_5PCvjVVqfz/view?usp=sharing",
+  "key": 20261220
  },
- "updated": "2026-12-20T12:46Z"
+ "updated": "2026-12-21T06:05Z"
 }
