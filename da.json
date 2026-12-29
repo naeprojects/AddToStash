@@ -5,14 +5,15 @@
   "key": 20261227
  },
  "dl": {
-  "t": "December 28, 2026",
-  "u": "https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-28-2026.pdf",
-  "key": 20261228
+  "t": "December 29, 2026",
+  "u": "https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-29-2026.pdf",
+  "key": 20261229,
+  "alt": "https://www.da.gov.ph/wp-content/uploads/2026/12/December-29-2026-DPI-AFC.pdf"
  },
  "cz": {
   "t": "December 28, 2026",
   "u": "https://drive.google.com/file/d/1BrTTvTyiT6YcH7DgdJ3085O_T4any0an/view?usp=sharing",
   "key": 20261228
  },
- "updated": "2026-12-28T21:01Z"
+ "updated": "2026-12-29T07:35Z"
 }
